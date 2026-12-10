@@ -1,0 +1,28 @@
+{
+  "task": "regression",
+  "target": "Predicted Expense",
+  "model": "Polynomial Ridge Regression (degree 2)",
+  "n_samples": 500,
+  "n_train": 400,
+  "n_test": 100,
+  "r2": 0.9941,
+  "mae": 4319.92,
+  "rmse": 5182.24,
+  "features": [
+    {
+      "name": "predicted_revenue",
+      "label": "Predicted Revenue",
+      "type": "money",
+      "min": 1000,
+      "max": 300000
+    }
+  ],
+  "importances": [
+    {
+      "name": "predicted_revenue",
+      "label": "Predicted Revenue",
+      "importance": 1.0
+    }
+  ],
+  "dataset": "synthetic domain data generated from the specification"
+}
